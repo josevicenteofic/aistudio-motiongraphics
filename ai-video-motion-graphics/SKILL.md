@@ -198,9 +198,9 @@ O storyboard é uma etapa interna de produção. Apresente-o ao usuário como pr
 A duração final deve acompanhar o áudio. Não encurte nem estique a narração para caber em uma duração arbitrária.
 
 Use por padrão:
-- **Vertical Editorial Style:** 9:16, 1080 × 1920.
-- **2D Animated Explainer:** 16:9, 1920 × 1080.
-- **3D Voxel Animation:** 16:9, 1920 × 1080.
+- **Vertical Editorial Style:** 16:9 (1920 x 1080) ou 9:16 (1080 x 1920).
+- **2D Animated Explainer:** 16:9 (1920 x 1080) ou 9:16 (1080 x 1920).
+- **3D Voxel Animation:** 16:9 (1920 x 1080) ou 9:16 (1080 x 1920).
 
 Se o usuário pedir outra proporção, adapte a composição sem simplesmente cortar elementos importantes.
 
